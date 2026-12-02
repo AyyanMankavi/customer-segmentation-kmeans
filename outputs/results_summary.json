@@ -1,0 +1,14 @@
+{
+  "dataset_rows": 200,
+  "chosen_k": 5,
+  "silhouette": 0.5547,
+  "davies_bouldin": 0.5722,
+  "calinski_harabasz": 248.65,
+  "best_k_model_b": 6,
+  "silhouette_model_b": 0.4284,
+  "dbscan_eps": 0.35,
+  "dbscan_min_samples": 3,
+  "ari_kmeans_vs_hierarchical": 0.942,
+  "ari_kmeans_vs_gmm": 0.956,
+  "stability_min_ari": 1.0
+}

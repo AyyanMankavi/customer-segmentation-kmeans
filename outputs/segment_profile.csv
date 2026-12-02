@@ -1,0 +1,6 @@
+Cluster,Segment,Customers,Avg_Age,Avg_Income,Avg_Spending,Female_Percent,Share_Percent
+0,Standard Customers,81,42.7,55.3,49.5,59.3,40.5
+1,Premium Customers,39,32.7,86.5,82.1,53.8,19.5
+2,Enthusiastic Spenders,22,25.3,25.7,79.4,59.1,11.0
+3,Careful Wealthy,35,41.1,88.2,17.1,45.7,17.5
+4,Budget Savers,23,45.2,26.3,20.9,60.9,11.5
